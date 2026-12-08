@@ -1,5 +1,14 @@
 [
   {
+    "fecha": "2026-12-07",
+    "dependencia": "PODER JUDICIAL ORGANO DE ADMINISTRACION JUDICIAL",
+    "fuente": "DOF",
+    "categoria": "Migratorio",
+    "titulo": "Acuerdo General del Pleno del Órgano de Administración Judicial, mediante el que se habilitan a los Juzgados de Distrito del Centro Auxiliar de la Primera Región, con residencia en la Ciudad de México, para que conozcan del trámite, resolución y ejecución de los asuntos de los Juzgados de Distrito en Materia Administrativa en la Ciudad de México, en los que se señalen como actos reclamados embargos de cuentas bancarias o la Ley de Turismo de la Ciudad de México; así como de los asuntos de los Juzgados de Distrito en Materia de Trabajo en la Ciudad de México en los que se reclamen multas impuestas por el Centro de Conciliación Laboral de la Ciudad de México",
+    "lectura": "La disposición incide en la forma de acreditar o tramitar la permanencia en México; conviene revisar requisitos y documentación antes de presentar o renovar solicitudes.",
+    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5806899&fecha=07/12/2026"
+  },
+  {
     "fecha": "2026-11-30",
     "dependencia": "SECRETARIA DE ECONOMIA",
     "fuente": "DOF",
@@ -205,14 +214,5 @@
     "titulo": "SRNL/1/2026: SUSPENSIÓN DE ACTIVIDADES JURISDICCIONALES EN LAS SALAS REGIONALES EN NUEVO LEÓN DEL TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA POR CAUSA DE FUERZA MAYOR",
     "lectura": "La suspensión incide en el cómputo de plazos ante el TFJA; conviene revisar expedientes fiscales, aduaneros o de comercio exterior radicados en la sala correspondiente antes de presentar promociones o recursos.",
     "url": "https://www.tfja.gob.mx/pdf/secretaria_general_de_acuerdos/acuerdos_sala_superior/2026/ACUERDO_SRNL-1-2026_SUSPENSI%C3%93N_02_OCTUBRE%202026.pdf"
-  },
-  {
-    "fecha": "2026-09-30",
-    "dependencia": "SNICE · Cupos",
-    "fuente": "SNICE",
-    "categoria": "Comercio Exterior",
-    "titulo": "Acta de la LPN No. 001/2027 para asignar el cupo de exportación de prendas de vestir de algodón o fibras artificiales o sintéticas (TPL1) establecido en el acuerdo por el que se dan a conocer los cupos de exportación e importación de mercancías textiles y prendas de vestir no originarias, susceptibles de recibir el trato arancelario preferencial, conforme al tratado entre los Estados Unidos de América, los Estados Unidos Mexicanos y Canadá",
-    "lectura": "El aviso abre o documenta un procedimiento de cupos o asignaciones comerciales; las empresas interesadas deben revisar bases, elegibilidad, documentación y calendario antes de participar.",
-    "url": "https://www.snice.gob.mx/~oracle/SNICE_DOCS/ACTALICITACION001-2027-LICITACION-ACTUALIDAD_20261001-20261001.pdf"
   }
 ]
