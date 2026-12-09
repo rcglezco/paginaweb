@@ -1,5 +1,14 @@
 [
   {
+    "fecha": "2026-12-09",
+    "dependencia": "SECRETARIA DE ECONOMIA",
+    "fuente": "DOF",
+    "categoria": "Comercio Exterior",
+    "titulo": "Resolución final del procedimiento administrativo de examen de vigencia de las cuotas compensatorias impuestas a las importaciones de lámina rolada en frío originarias de la República Popular China, independientemente del país de procedencia",
+    "lectura": "El examen de vigencia abre la revisión de una cuota compensatoria aplicable a importaciones específicas; quienes operen la mercancía señalada deben revisar origen, fracción arancelaria y exposición comercial antes de cerrar operaciones.",
+    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5807127&fecha=09/12/2026"
+  },
+  {
     "fecha": "2026-12-07",
     "dependencia": "PODER JUDICIAL ORGANO DE ADMINISTRACION JUDICIAL",
     "fuente": "DOF",
@@ -205,14 +214,5 @@
     "titulo": "Acuerdo por el cual se establecen los requisitos y medidas fitosanitarias para la movilización nacional de fruta fresca de aguacate con fines de exportación",
     "lectura": "La publicación modifica condiciones aplicables a operaciones de importación o exportación; quienes operen mercancías alcanzadas deben revisar requisitos, fracciones arancelarias y documentación antes de ejecutar la operación.",
     "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5800159&fecha=01/10/2026"
-  },
-  {
-    "fecha": "2026-10-01",
-    "dependencia": "Tribunal Federal de Justicia Administrativa",
-    "fuente": "TFJA",
-    "categoria": "Defensa Fiscal",
-    "titulo": "SRNL/1/2026: SUSPENSIÓN DE ACTIVIDADES JURISDICCIONALES EN LAS SALAS REGIONALES EN NUEVO LEÓN DEL TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA POR CAUSA DE FUERZA MAYOR",
-    "lectura": "La suspensión incide en el cómputo de plazos ante el TFJA; conviene revisar expedientes fiscales, aduaneros o de comercio exterior radicados en la sala correspondiente antes de presentar promociones o recursos.",
-    "url": "https://www.tfja.gob.mx/pdf/secretaria_general_de_acuerdos/acuerdos_sala_superior/2026/ACUERDO_SRNL-1-2026_SUSPENSI%C3%93N_02_OCTUBRE%202026.pdf"
   }
 ]
