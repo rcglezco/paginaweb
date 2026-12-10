@@ -1,5 +1,14 @@
 [
   {
+    "fecha": "2026-12-10",
+    "dependencia": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS CORREDOR INTEROCEANICO DEL ISTMO DE TEHUANTEPEC",
+    "fuente": "DOF",
+    "categoria": "Aduanas",
+    "titulo": "Acuerdo por el que se emite el Código de Conducta del Corredor Interoceánico del Istmo de Tehuantepec",
+    "lectura": "La publicación incide en operaciones de tránsito aduanero o internacional; quienes muevan mercancías bajo esta figura deben revisar ruta autorizada, condiciones de traslado, garantías y consecuencias por incumplimiento.",
+    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5807246&fecha=10/12/2026"
+  },
+  {
     "fecha": "2026-12-09",
     "dependencia": "SECRETARIA DE ECONOMIA",
     "fuente": "DOF",
@@ -205,14 +214,5 @@
     "titulo": "Acta de la LPN No. 002/2027 para asignar el cupo de exportación de prendas de vestir de lana (TPL2) establecido en el acuerdo por el que se dan a conocer los cupos de exportación e importación de mercancías textiles y prendas de vestir no originarias, susceptibles de recibir el trato arancelario preferencial, conforme al tratado entre los Estados Unidos de América, los Estados Unidos Mexicanos y Canadá",
     "lectura": "El aviso abre o documenta un procedimiento de cupos o asignaciones comerciales; las empresas interesadas deben revisar bases, elegibilidad, documentación y calendario antes de participar.",
     "url": "https://www.snice.gob.mx/~oracle/SNICE_DOCS/ACTALICITACION002-2027-LICITACION-ACTUALIDAD_20261001-20261001.pdf"
-  },
-  {
-    "fecha": "2026-10-01",
-    "dependencia": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
-    "fuente": "DOF",
-    "categoria": "Comercio Exterior",
-    "titulo": "Acuerdo por el cual se establecen los requisitos y medidas fitosanitarias para la movilización nacional de fruta fresca de aguacate con fines de exportación",
-    "lectura": "La publicación modifica condiciones aplicables a operaciones de importación o exportación; quienes operen mercancías alcanzadas deben revisar requisitos, fracciones arancelarias y documentación antes de ejecutar la operación.",
-    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5800159&fecha=01/10/2026"
   }
 ]
