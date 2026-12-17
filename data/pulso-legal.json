@@ -1,5 +1,14 @@
 [
   {
+    "fecha": "2026-12-17",
+    "dependencia": "SECRETARIA DE MARINA",
+    "fuente": "DOF",
+    "categoria": "Aduanas",
+    "titulo": "Tercer Addendum al Título de Concesión para la Administración Portuaria Integral del Puerto de Mazatlán, que otorga la Secretaría de Marina a favor de la Administración del Sistema Portuario Nacional Mazatlán, S.A",
+    "lectura": "La publicación modifica reglas o procedimientos aduaneros; las operaciones vinculadas deben revisar despacho, documentación, autorizaciones y controles antes de ejecutar movimientos.",
+    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5807943&fecha=17/12/2026"
+  },
+  {
     "fecha": "2026-12-15",
     "dependencia": "SECRETARIA DE ENERGIA",
     "fuente": "DOF",
@@ -205,14 +214,5 @@
     "titulo": "SRG/03/2026: SUSPENSIÓN DE ACTIVIDADES JURISDICCIONALES DE LA SALA REGIONAL EN GUERRERO DEL TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA, POR CAUSA DE FUERZA MAYOR",
     "lectura": "La suspensión incide en el cómputo de plazos ante el TFJA; conviene revisar expedientes fiscales, aduaneros o de comercio exterior radicados en la sala correspondiente antes de presentar promociones o recursos.",
     "url": "https://www.tfja.gob.mx/pdf/secretaria_general_de_acuerdos/acuerdos_sala_superior/2026/Acuerdo_SRG-03-2026_SuspensionlaboresSalaGuerrero_09-10-2026.pdf"
-  },
-  {
-    "fecha": "2026-10-08",
-    "dependencia": "SECRETARIA DE ECONOMIA",
-    "fuente": "DOF",
-    "categoria": "Comercio Exterior",
-    "titulo": "Declaratoria del inicio del procedimiento administrativo de examen de vigencia de la cuota compensatoria impuesta a las importaciones de ferrosilicomanganeso originarias de la República de la India, independientemente del país de procedencia",
-    "lectura": "El examen de vigencia abre la revisión de una cuota compensatoria aplicable a importaciones específicas; quienes operen la mercancía señalada deben revisar origen, fracción arancelaria y exposición comercial antes de cerrar operaciones.",
-    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5800733&fecha=08/10/2026"
   }
 ]
