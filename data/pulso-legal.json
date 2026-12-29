@@ -1,5 +1,23 @@
 [
   {
+    "fecha": "2026-12-29",
+    "dependencia": "SECRETARIA DE ECONOMIA",
+    "fuente": "DOF",
+    "categoria": "Comercio Exterior",
+    "titulo": "Acuerdo que modifica el diverso por el que la Secretaría de Economía emite reglas y criterios de carácter general en materia de comercio exterior",
+    "lectura": "La publicación modifica condiciones aplicables a operaciones de importación o exportación; quienes operen mercancías alcanzadas deben revisar requisitos, fracciones arancelarias y documentación antes de ejecutar la operación.",
+    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5809159&fecha=29/12/2026"
+  },
+  {
+    "fecha": "2026-12-29",
+    "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+    "fuente": "DOF",
+    "categoria": "Aduanas",
+    "titulo": "Reglas Generales de Comercio Exterior para 2027 y sus Anexos 13 y 22",
+    "lectura": "La actualización exige revisar procedimientos internos de despacho, padrones, certificaciones o autorizaciones aduaneras vinculadas con la regla modificada.",
+    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5809155&fecha=29/12/2026"
+  },
+  {
     "fecha": "2026-12-28",
     "dependencia": "PRESIDENCIA DE LA REPUBLICA",
     "fuente": "DOF",
@@ -196,23 +214,5 @@
     "titulo": "Acuerdo por el que se modifica la delimitación y determinación del recinto portuario del Puerto de Mazatlán, ubicado en el Municipio de Mazatlán, Estado de Sinaloa",
     "lectura": "La publicación modifica reglas o procedimientos aduaneros; las operaciones vinculadas deben revisar despacho, documentación, autorizaciones y controles antes de ejecutar movimientos.",
     "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5801477&fecha=19/10/2026"
-  },
-  {
-    "fecha": "2026-10-13",
-    "dependencia": "PRESIDENCIA DE LA REPUBLICA",
-    "fuente": "DOF",
-    "categoria": "Aduanas",
-    "titulo": "Decreto por el que se establecen las condiciones aplicables al tránsito internacional de mercancías que se efectúe desde las aduanas ubicadas en los Puertos de Coatzacoalcos, Veracruz y de Salina Cruz, Oaxaca",
-    "lectura": "La publicación incide en operaciones de tránsito aduanero o internacional; quienes muevan mercancías bajo esta figura deben revisar ruta autorizada, condiciones de traslado, garantías y consecuencias por incumplimiento.",
-    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5800978&fecha=13/10/2026"
-  },
-  {
-    "fecha": "2026-10-13",
-    "dependencia": "PRESIDENCIA DE LA REPUBLICA",
-    "fuente": "DOF",
-    "categoria": "Comercio Exterior",
-    "titulo": "Decreto por el que se modifica la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación",
-    "lectura": "La publicación modifica tratamiento arancelario o condiciones de clasificación aplicables a mercancías específicas; las empresas alcanzadas deben revisar fracción arancelaria, requisitos y alcance operativo antes de importar.",
-    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5800977&fecha=13/10/2026"
   }
 ]
