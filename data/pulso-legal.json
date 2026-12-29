@@ -1,5 +1,23 @@
 [
   {
+    "fecha": "2026-12-28",
+    "dependencia": "PRESIDENCIA DE LA REPUBLICA",
+    "fuente": "DOF",
+    "categoria": "Comercio Exterior",
+    "titulo": "Decreto por el que se modifica el diverso por el que se exenta el pago de arancel de importación y se otorgan facilidades administrativas a diversas mercancías de la canasta básica y de consumo básico de las familias",
+    "lectura": "La publicación modifica tratamiento arancelario o condiciones de clasificación aplicables a mercancías específicas; las empresas alcanzadas deben revisar fracción arancelaria, requisitos y alcance operativo antes de importar.",
+    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5809121&fecha=28/12/2026"
+  },
+  {
+    "fecha": "2026-12-28",
+    "dependencia": "PRESIDENCIA DE LA REPUBLICA",
+    "fuente": "DOF",
+    "categoria": "Aduanas",
+    "titulo": "Decreto por el que se modifica el diverso por el que se otorgan estímulos fiscales para apoyar la estrategia nacional denominada \"Plan México\", para fomentar nuevas inversiones, que incentiven programas de capacitación dual e impulsen la innovación, el Decreto por el que se fomenta la inversión de los contribuyentes que realicen actividades económicas productivas al interior de los Polos de Desarrollo para el Bienestar del istmo de Tehuantepec y el Decreto por el que se fomenta la inversión en los Polos Industriales del Bienestar Progreso I y Mérida I del estado de Yucatán",
+    "lectura": "La publicación modifica reglas o procedimientos aduaneros; las operaciones vinculadas deben revisar despacho, documentación, autorizaciones y controles antes de ejecutar movimientos.",
+    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5809119&fecha=28/12/2026"
+  },
+  {
     "fecha": "2026-12-22",
     "dependencia": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
     "fuente": "DOF",
@@ -196,23 +214,5 @@
     "titulo": "Decreto por el que se modifica la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación",
     "lectura": "La publicación modifica tratamiento arancelario o condiciones de clasificación aplicables a mercancías específicas; las empresas alcanzadas deben revisar fracción arancelaria, requisitos y alcance operativo antes de importar.",
     "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5800977&fecha=13/10/2026"
-  },
-  {
-    "fecha": "2026-10-12",
-    "dependencia": "SECRETARIA DE ECONOMIA",
-    "fuente": "DOF",
-    "categoria": "Comercio Exterior",
-    "titulo": "Resolución preliminar del procedimiento administrativo de investigación antidumping sobre las importaciones de bicicletas para adulto originarias de la República Popular China, independientemente del país de procedencia",
-    "lectura": "El procedimiento antidumping puede modificar cargas o condiciones aplicables a importaciones específicas; quienes operen la mercancía señalada deben revisar origen, fracción arancelaria y exposición comercial.",
-    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5800940&fecha=12/10/2026"
-  },
-  {
-    "fecha": "2026-10-09",
-    "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
-    "fuente": "DOF",
-    "categoria": "Aduanas",
-    "titulo": "Acuerdo que modifica el diverso por el que se determina la circunscripción territorial de las aduanas y las secciones aduaneras de las aduanas",
-    "lectura": "La publicación modifica reglas o procedimientos aduaneros; las operaciones vinculadas deben revisar despacho, documentación, autorizaciones y controles antes de ejecutar movimientos.",
-    "url": "https://diariooficial.gob.mx/nota_detalle.php?codigo=5800920&fecha=09/10/2026"
   }
 ]
